@@ -701,7 +701,10 @@ class DocumentPdfTests(BaseDataMixin, TestCase):
         self.user.refresh_from_db()
         invoice_html = render_to_string('pdf/invoice_pdf.html', {'invoice': invoice}, request=request)
         self.assertIn('Balance due', invoice_html)
-        self.assertIn('Prepared by: <b>Rukiah</b>', invoice_html)  # staff name, not the login's username
+        self.assertNotIn('Prepared by', invoice_html)
+        self.assertIn('Housing Finance Bank', invoice_html)
+        self.assertIn('01460012971114', invoice_html)
+        self.assertIn('60% payment', invoice_html)
         for name, phone in (('James', '0772 682 448'), ('Rukiah', '0704 316 745'), ('Office line', '0393 254 159')):
             self.assertIn(f'<span class="contact-name">{name}</span> - {phone}', invoice_html)
         self.assertIn('450,000', invoice_html)

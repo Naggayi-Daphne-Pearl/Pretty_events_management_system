@@ -15,6 +15,8 @@ def branding(request):
         'COMPANY_WEBSITE_EMAIL': settings.COMPANY_WEBSITE_EMAIL,
         'COMPANY_LOGO_STATIC_PATH': settings.COMPANY_LOGO_STATIC_PATH,
         'COMPANY_LOGO_DARK_STATIC_PATH': settings.COMPANY_LOGO_DARK_STATIC_PATH,
+        'PAYMENT_TERMS': settings.PAYMENT_TERMS,
+        'BANK_ACCOUNTS': settings.BANK_ACCOUNTS,
         'CURRENCY': settings.CURRENCY,
         'EMAIL_ENABLED': settings.EMAIL_ENABLED,
     }

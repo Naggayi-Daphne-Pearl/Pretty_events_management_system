@@ -1,7 +1,6 @@
 {% extends "pdf/_document_base.html" %}
 {% load humanize %}
 {% load people %}
-{% block sign_left %}<div class="sign-line">Prepared by:{% if invoice.created_by %} <b>{{ invoice.created_by|person_name }}</b>{% endif %}</div>{% endblock %}
 {% block doc_type %}Invoice{% endblock %}
 {% block doc_number %}{{ invoice.number }}{% endblock %}
 {% block doc_details %}
@@ -15,3 +14,4 @@
 {% include "pdf/_invoice_items.html" with doc=invoice event=invoice.event %}
 {% if invoice.notes %}<div class="notes"><b>Notes:</b> {{ invoice.notes }}</div>{% endif %}
 {% endblock %}
+{% block payment_info %}{% include "pdf/_payment_info.html" %}{% endblock %}

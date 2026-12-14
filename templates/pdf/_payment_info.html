@@ -1,0 +1,8 @@
+{% if PAYMENT_TERMS or BANK_ACCOUNTS %}
+<div class="payment">
+    {% for line in PAYMENT_TERMS %}<p>{{ line }}</p>{% endfor %}
+    {% if BANK_ACCOUNTS %}<table>
+        {% for bank, number, branch in BANK_ACCOUNTS %}<tr><td><b>{{ bank }}</b></td><td>{{ number }}</td><td>{{ branch }}</td></tr>{% endfor %}
+    </table>{% endif %}
+</div>
+{% endif %}

@@ -63,6 +63,10 @@
     table.sign { width: 100%; margin-top: 34px; border-collapse: collapse; }
     table.sign td { width: 50%; vertical-align: bottom; font-size: 10px; }
     .sign-line { border-top: 1px solid #000; width: 75%; padding-top: 3px; }
+    .payment { margin-top: 14px; font-size: 10px; line-height: 1.45; }
+    .payment p { margin: 0 0 4px; }
+    .payment table { border-collapse: collapse; margin-top: 4px; }
+    .payment td { padding: 1px 18px 1px 0; vertical-align: top; }
     .footer { margin-top: 22px; text-align: center; font-size: 9.5px; }
     .footer .motto { font-family: 'DejaVu Serif', 'Times New Roman', serif; font-style: italic; font-weight: bold; margin-top: 2px; }
 </style>
@@ -95,9 +99,11 @@
 
 {% block body %}{% endblock %}
 
+{% block payment_info %}{% endblock %}
+
 <table class="sign">
     <tr>
-        <td>{% block sign_left %}<div class="sign-line">Prepared by:</div>{% endblock %}</td>
+        <td>{% block sign_left %}{% endblock %}</td>
         <td style="text-align:right;"><div class="sign-line" style="margin-left:auto;">For: {{ COMPANY_LEGAL_NAME }}</div></td>
     </tr>
 </table>
