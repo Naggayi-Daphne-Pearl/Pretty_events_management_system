@@ -31,3 +31,4 @@
 <div class="amount-box"><span>Shs.</span>{{ receipt.payment.amount|floatformat:0|intcomma }}</div>
 {% endblock %}
 {% block sign_left %}{% with by=receipt.payment.received_by %}<div class="sign-line">Received by:{% if by %} <b>{{ by|person_name }}</b>{% endif %}</div>{% endwith %}{% endblock %}
+{% block payment_info %}{% include "pdf/_payment_info.html" %}{% endblock %}

@@ -1,7 +1,6 @@
 {% extends "pdf/_document_base.html" %}
 {% load humanize %}
 {% load people %}
-{% block sign_left %}<div class="sign-line">Prepared by:{% if quotation.created_by %} <b>{{ quotation.created_by|person_name }}</b>{% endif %}</div>{% endblock %}
 {% block doc_type %}Quotation{% endblock %}
 {% block doc_number %}{{ quotation.number }}{% endblock %}
 {% block doc_details %}

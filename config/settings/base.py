@@ -190,6 +190,16 @@ COMPANY_CONTACTS = [
     ('Office line', '0393 254 159'),
 ]
 COMPANY_PHONES = [phone for _, phone in COMPANY_CONTACTS]
+# Printed under the line items on invoices and receipts.
+PAYMENT_TERMS = [
+    'Confirmation of 60% payment is mandatory before delivery of services and full payment upon delivery of all items.',
+    'EFT or Cheque payments be made in the names of Pretty Events Limited.',
+]
+# (bank, account number, branch)
+BANK_ACCOUNTS = [
+    ('Housing Finance Bank', '1100152259', 'Kololo Branch'),
+    ('DFCU Bank', '01460012971114', 'Jinja Branch'),
+]
 COMPANY_EMAIL = 'prettyevents5@gmail.com'
 COMPANY_WEBSITE_EMAIL = 'info@prettyeventslimited.co.ug'
 COMPANY_LOGO_STATIC_PATH = 'branding/pretty-events-logo.png'
